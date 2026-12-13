@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-12T18:11:53Z",
+  "actualizado": "2026-12-13T17:41:20Z",
   "proyecto": "Código ANK",
   "repo": "Alejandrokiriatos/codigo-ank",
   "instalaciones": 27,
-  "activosHoy": 0,
+  "activosHoy": 1,
   "activosMes": 0,
   "mes": "2026-12",
   "promedio7": 0,
-  "diasConDatos": 45,
+  "diasConDatos": 46,
   "historial": [
     {
       "fecha": "2026-10-27",
@@ -232,6 +232,11 @@
     {
       "fecha": "2026-12-12",
       "activos": 0,
+      "instalaciones": 27
+    },
+    {
+      "fecha": "2026-12-13",
+      "activos": 1,
       "instalaciones": 27
     }
   ],
